@@ -162,7 +162,7 @@ export default function Home() {
           <div className="portraitCard">
             <img
               className="portraitPhoto"
-              src="/mcmillon-walton.png"
+              src="/mcmillon-walton.jpg?v=2"
               alt="Mcmillon Walton"
             />
             <div className="portraitMeta">

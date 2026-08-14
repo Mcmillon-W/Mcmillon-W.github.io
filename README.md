@@ -12,7 +12,7 @@ Open `app/page.tsx` to update:
 - the Zomato / District experience details and impact metrics;
 - the skills with any additional technologies you want to highlight;
 - the contact email, LinkedIn, and GitHub links if they ever change;
-- `public/mcmillon-walton.png` if you want to replace the current portrait;
+- `public/mcmillon-walton.jpg` if you want to replace the current portrait;
 - `public/og.png` if you want to replace the social sharing preview.
 
 Site title and search description live in `app/layout.tsx`. Colors, spacing,
