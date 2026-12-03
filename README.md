@@ -35,9 +35,9 @@ Open `http://localhost:3000`.
 npm test
 ```
 
-## Publish at mcmillon1.github.io
+## Publish at mcmillon-w.github.io
 
-Create a new public GitHub repository named exactly `mcmillon1.github.io`, then
+Create a new public GitHub repository named exactly `Mcmillon-W.github.io`, then
 push this project to it:
 
 ```bash
@@ -45,14 +45,14 @@ git init
 git add .
 git commit -m "Build Mcmillon Walton portfolio"
 git branch -M main
-git remote add origin https://github.com/mcmillon1/mcmillon1.github.io.git
+git remote add origin https://github.com/Mcmillon-W/Mcmillon-W.github.io.git
 git push -u origin main
 ```
 
 In the repository on GitHub, open **Settings → Pages** and choose **GitHub
 Actions** under **Build and deployment → Source**. The included workflow builds
 the static portfolio and publishes it automatically. When the workflow is
-green, the site is available at `https://mcmillon1.github.io/`.
+green, the site is available at `https://mcmillon-w.github.io/`.
 
 Every later push to `main` republishes the site automatically.
 
