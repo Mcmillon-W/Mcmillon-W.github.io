@@ -385,7 +385,7 @@ export default function Home() {
         </a>
         <div className="socialRow">
           <a href="https://www.linkedin.com/in/mcmillon-walton-0478ba190/" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a>
-          <a href="https://github.com/mcmillon1" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+          <a href="https://github.com/Mcmillon-W" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
           <a href="#top">Back to top <span>↑</span></a>
         </div>
       </section>
